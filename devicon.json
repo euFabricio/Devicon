@@ -1584,12 +1584,10 @@
         ],
         "versions": {
             "svg": [
-                "original",
-                "line"
+                "original"
             ],
             "font": [
-                "original",
-                "line"
+                "original"
             ]
         },
         "color": "#a9bacd",
@@ -1607,7 +1605,11 @@
                 "alias": "plain-wordmark"
             },
             {
-                "base": "line",
+                "base": "original",
+                "alias": "line"
+            },
+            {
+                "base": "original",
                 "alias": "line-wordmark"
             }
         ]
